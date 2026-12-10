@@ -3,7 +3,7 @@
  "package": "orderings",
  "version": "1.0.0",
  "title": "مكتبة orderings للغة APL",
- "description": "مكتبة orderings للغة APL. كلمات عربية للغة APL تلف حزمة orderings.",
+ "description": "ترتيبات المقارنة كأنواع بروتوكولية بأسماء عربية: الترتيب الجزئي والكلي.",
  "entry": "orderings_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
